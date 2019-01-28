@@ -2,6 +2,8 @@
 
 This is a simple blog that has written by Golang. It can show the article from the `.md` files under markdown format.
 
+https://github.com/thenguyenit/go-blog
+
 ### Technical
 
 ##### MVC Pattern
