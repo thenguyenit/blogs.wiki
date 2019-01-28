@@ -1,10 +1,12 @@
 Cuộc sống luôn là một sự tình cờ
 
-Clean Architecture được note lại từ một sự tình cờ, mình may mắn đọc được một bài viết của bác Bob, Robert C. Martin, người viết ra cuốn sách rất nổi tiếng là Clean Code và tuyên ngôn Agile.
-
-[Link](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+Bài viết này minh note lại cho sự tình cờ đó, mình may mắn đọc được một bài viết của bác Bob, Robert C. Martin, người viết ra cuốn sách rất nổi tiếng là Clean Code và tuyên ngôn Agile. [Link](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 
 ![Clean Architecture](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
+
+Lịch sử giống như một củ hành. Những điều bạn thấy ở hiện tại là bề mặt của củ hành, và sau khi bạn bóc tách lớp ngoài cùng thì lớp thứ 2 sẽ giúp bạn hiểu cơ bản của những điều thường nhật, và lớp bên nữa sẽ giải thích cho những câu hỏi tại sao của những điều căn bản ở lớp thứ nhất...
+
+Trong phần mềm cũng vậy, việc tách lớp sẽ giúp cho toàn bộ kiến trúc sẽ quản lý và vận hành hơn.
 
 Những yếu tố được xem là cốt lõi cho một kiến trúc hệ thống bao gồm:
 1. Independent of Frameworks (Độc lập với framework): mỗi framework luôn có những điểm mạnh lẫn điểm yếu của nó, nên việc thiết kế hệ thống nên tránh việc phụ thuộc vào các thư viện của framework và nên việc xem framework như là một công cụ với mục địch tạo ra một ứng dụng nhanh hơn.
