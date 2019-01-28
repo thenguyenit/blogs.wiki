@@ -1,6 +1,6 @@
 Cuộc sống luôn là một sự tình cờ
 
-Mình tìm hiểu Golang một cách rất tình cờ và những điều lạ lẵm mà Golang mang lại làm mình quyết định lưu lại vài dòng cảm xúc với nó ở đây.
+Mình tìm hiểu Golang một cách cũng rất tình cờ và những điều lạ lẵm mà Golang mang lại làm mình quyết định lưu lại vài dòng cảm xúc với nó ở đây.
 
 
 ### SỰ ĐƠN GIẢN CẦN THIẾT
