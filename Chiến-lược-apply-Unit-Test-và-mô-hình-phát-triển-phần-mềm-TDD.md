@@ -18,4 +18,4 @@ TDD sẽ giúp chúng ta định hình được ý tưởng thiết kế phần 
 
 ## Tóm lại
 
-TDD và Unit Test chỉ là những công cụ với ý định giúp chúng ta phát triển phần mềm thêm ổn định và chất lượng nhưng đôi khi vô chiêu lại hơn hữu chiêu, TDD và Unit Test lại không cần thiết trong một số trường hợp.
+Để code có thể test được (testable) và test nó một cách chính xác là cốt lõi của việc nâng cao chất lượng phần mềm. Còn TDD và Unit Test chỉ là những công cụ với ý định giúp chúng ta phát triển phần mềm thêm ổn định và chất lượng nhưng đôi khi vô chiêu lại hơn hữu chiêu, TDD và Unit Test lại không cần thiết trong một số trường hợp.
