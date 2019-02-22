@@ -14,7 +14,7 @@ Nói một xíu về Continuous Delivery hay còn gọi là CD, nó có nghĩa x
 **3. Giảm thời gian deploy:** Nếu bạn là Developer hay QA, thì bạn cũng biết chúng ta đã phải tốn một khoảng lớn thời gian để build/deploy những release/fix bug phục vụ cho việc Testing. Tại sao chúng ta không thiết lập việc này sẽ chạy một cách tự động luôn?
 
 # Những nhân tố cần có để dựng CI
-* Source code version control (GIT)
+* Source code version control
 * Jenkins 
 * Testing server
 * Integration testing env
