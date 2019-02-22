@@ -18,3 +18,4 @@ Nói một xíu về Continuous Delivery hay còn gọi là CD, nó có nghĩa x
 * Jenkins 
 * Testing server
 * Integration testing env
+![](https://raw.githubusercontent.com/thenguyenit/blogs/master/CI.png)
