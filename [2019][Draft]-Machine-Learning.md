@@ -1,6 +1,7 @@
 # Machine Learning là gì?
-Để hiểu theo cách cơ bản nhất, Machine Learning là việc chúng ta mô hình hoá dữ liệu bằng máy tính.
-Việc learning của máy tính có 2 bước chính:
+Để hiểu theo cách cơ bản nhất, Machine Learning là cách chúng ta mô hình hoá những dữ liệu bằng máy tính.
+
+Machine learning có 2 bước chính:
 * Xây dựng mối tương quan giữa các biến số bằng mô hình thống kê
 * Từ đó dùng mô hình thống kê để tiên đoán cho các quần thể khác
 
