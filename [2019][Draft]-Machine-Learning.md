@@ -13,15 +13,15 @@ Từ X và Y chúng ta sẽ mô hình hoá mối liên quan giữa X và Y hay t
 
 Dựa vào phân loại của X và Y, người ta nhóm cách loại mô hình của Machine Learning thành:
 
-Nếu dữ liệu có Y và Y là biến liên tục thì nó thuộc nhóm Supervise Learning Regression
-Nếu dữ liệu có Y và Y là biến phân nhóm thì nó thuộc nhóm Supervise Learning Classification
---
-Nếu dữ liệu không có Y và X là biến liên tục thì nó thuộc nhóm Unsupervised Learning Dimensionality Reduction
-Nếu dữ liệu không có Y và X là biến phân nhóm thì nó thuộc nhóm Unsupervised Learning Clustering
+* Nếu dữ liệu có Y và Y là biến liên tục thì nó thuộc nhóm Supervised Learning Regression
+* Nếu dữ liệu có Y và Y là biến phân nhóm thì nó thuộc nhóm Supervised Learning Classification
+* Nếu dữ liệu không có Y nhưng tiên đoán Y là biến liên tục thì nó thuộc nhóm Unsupervised Learning Dimensionality Reduction
+* Nếu dữ liệu không có Y nhưng tiên đoán Y là biến phân nhóm thì nó thuộc nhóm Unsupervised Learning Clustering
 
-## Supervise Learning (học có giám sát)
+## Supervised Learning (học có giám sát)
+
 Hiểu theo một cách khác, nếu chúng ta có một tập dữ liệu trong đó đã có Data(X) và Label(Y), từ cặp dữ liệu bao gồm Data, Label này ta sẽ cho máy tính học, và sau khi học xong, chúng ta đưa một Data mới cho máy tính và máy tính sẽ tiên đoán Label cho Data này.
-Thuật toán của Supervise Learning thường được chia làm 2 loại:
+Thuật toán của Supervised Learning thường được chia làm 2 loại:
 1. Classification
 Nghĩa là các Label được chia ra thành một số hữu hạn nhóm
 
@@ -39,7 +39,7 @@ Và điều ta cần là tìm ra model hay phương trình để mô tả bộ D
 
 Ta cùng xem qua thuật toán Hồi Quy Tuyến Tính xem có thể áp dụng cho trường hợp này không?
 
-## Thuật toán đơn giản nhất Liner Regression (Hồi Quy Tuyến Tính) cho Supervise Learning.
+## Thuật toán đơn giản nhất Linear Regression(Hồi Quy Tuyến Tính) cho Supervise Learning.
 
 **Mục tiêu của mô hình Hồi Quy Tuyến Tính:**
 * Tìm ra một phương trình để mô tả mối liên quan giữa những biến tiên lượng và kết quả (outcome variable)
@@ -62,6 +62,20 @@ và có công thức: gradient = (y2 - y1) / (x2 - x1)
 
 ![](https://github.com/thenguyenit/blogs/blob/master/images/slope.png?raw=true)
 
-## Reinforcement Learning
-Là những bài toán giúp cho hệ thống tự động xác định hành vi dựa trên hoàn cảnh để đạt được lợi ích cao nhất 
-Ví dụ như AlphaGo, AlphaGo ban đầu sẽ học cách chơi cờ của con người và sao đó AlphaGo sẽ chơi với nhau từ đó tìm ra những nước đi tối ưu nhất.
+## Thuật toán đơn giản thứ nhì K-Means Clustering cho UnSupervised Learning.
+Trong UnSupervised Learning, chúng ta sẽ không biết giá trị Y và mục đích của K-Means Clustering là phân dữ liệu thành các cụm sao cho mỗi cụm có một tính chất giống nhau. Chúng ta cần xác định số lượng cụm cần phân chia.
+
+![](https://github.com/thenguyenit/blogs/blob/master/images/k-means-clustering.png?raw=true)
+
+Dưới góc nhìn của toán học K-Means Clustering dùng để tìm ra những điểm màu vàng sao cho khoảng cách giữa các điểm màu xanh lá cây đến hình điểm màu vàng hình tròn, các điểm màu xanh dương đến điểm màu vàng hình tam giác và các điểm màu đỏ đến điểm màu vàng hình vuông là nhỏ nhất.
+
+Ví dụ thực tế: Ta có một bộ dữ liệu hình ảnh về chữ số viết tay, và bài toán của chúng ta là phân biệt các chữ số viết tay ấy.
+Bài toán thoả điều kiện của K-Means Clustering là có X mà chưa có Y và Y sẽ được phân ra làm các cụm.
+
+Và K-Means Clustering sẽ chạy các bước như sau: 
+Đề bài: Ta có dữ liệu đầu vào X, và chúng ta muôn phân ra số lượng cluster là K.
+Phép toán:
+1. Chọn K điểm bất kỳ làm các điểm Center màu vàng.
+2. Đo khoảng cách của tất cả các điểm đến tất cả các điểm Center từ đó phân các điểm ra từng cluster sao cho khoảng cách đến các điểm center point là gần nhất.
+3. Cập nhật các điểm Center cho từng Cluster bằng cách tính trung bình cộng khoản cách của tất cả các điểm thuộc vào từng Cluster
+4. Quay lại bước 2. Nếu bước 2 không có thay đổi thì dừng thuật toán
