@@ -1,4 +1,4 @@
-## Why is create a technical specification document?
+## Why create a technical specification document
 
 A technical specification document is most important in the development cycle, It's going to define the requirements, the techical design, the procedures related to the changes, the scope.
 This document provides the information to developers, designer and business team and makes sure the same page on the understanding.
