@@ -16,11 +16,11 @@ If we don't create it, the problem's can include:
 
 * **Assumptions:** In order to show the factors affect to project or the constraints that present limitation to a project.
 
-* **Risks:** A section will show the factors that affect to project, such as performance, security
+* **Risks:** A section will show the factors that affect to project, such as performance, security or threat modeling.
 
 * **Dependencies:** A section will show the dependencies service/API that will be affected. Or the checklist on the deployment time. (Downtime, Restart service,...)
 
-* **Requirement & User Story:** A section will show detail so that designer and developer can work to meet all requirement and the tester can confirm that they all have been satisfied. There are userstory, the technical design diagram, database changes, test case.
+* **Requirement & User Story:** A section will show detail so that designer and developer can work to meet all requirement and the tester can confirm that they all have been satisfied. There are user-story, the technical design diagram, database changes, test case.
 
 * **References:** We will create a list of supporting documents and links.
 
