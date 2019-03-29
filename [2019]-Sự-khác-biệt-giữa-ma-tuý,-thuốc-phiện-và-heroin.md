@@ -1,6 +1,7 @@
+![](https://github.com/thenguyenit/blogs/blob/master/images/opium.jpg)
 **Thuốc phiện** hay á phiện hay tên tiếng Anh là Opium nó được chiết suất từ vỏ của hạt mầm cây anh túc (người Tày gọi tên rất mỹ miều là cây nàng tiên)
 Người ta cạo lớp vỏ của hạt mầm cây anh túc để lấy nhựa (hay còn gọi thuốc đen), sao đó phết lớp nhựa lên trên một tấm giấy bản rồi đem hong khô. Đó là "thuốc sống". Lấy thuốc sống bóc bỏ giấy, đem dầm vào nước sôi, lọc sạch rồi đun cho đặc lại thì thành "thuốc chín". 
-
+![](https://github.com/thenguyenit/blogs/blob/master/images/cao.jpg)
 **Heroin**
 Hàm lượng hoạt chất morphin trong nhựa cây thuốc phiện chiếm rất cao 10%, các bậc thầy về hoá học sẽ dùng tài của mình để ghép hoạt chất axetyl vào morphin để tạo ra chất có độ dẫn phê hơn là heroin.
 
@@ -27,3 +28,7 @@ Từ 1kg heroin có thể chế thành 25.000 tép heroin.
 * Các chất ma túy khác ở thể rắn có khối lượng 300 gam trở lên;
 * Các chất ma túy khác ở thể lỏng có thể tích 750 mililít trở lên;
 * Có 02 chất ma túy trở lên mà tổng số lượng của các chất đó tương đương với số lượng chất ma túy quy định tại một trong các điểm từ điểm a đến điểm g khoản này. 
+
+## Nguồn:
+* [Luật sư](https://lsx.vn/mot-banh-heroin-nang-bao-nhieu)
+* [Wiki](https://vi.wikipedia.org/wiki/Anh_t%C3%BAc)
