@@ -18,10 +18,11 @@ Tôi sẽ viết lại những thứ tôi cảm thấy mình mơ hồ hay lạc 
 * [Sự khác biệt giữa ma tuý, thuốc phiện và heroin](https://github.com/thenguyenit/blogs/wiki/S%E1%BB%B1-kh%C3%A1c-bi%E1%BB%87t-gi%E1%BB%AFa-ma-tu%C3%BD,-thu%E1%BB%91c-phi%E1%BB%87n-v%C3%A0-heroin)
  
 ## 2018
-* [Clean-Architecture](https://github.com/thenguyenit/blogs/wiki/Clean-Architecture)
+* [Clean Architecture](https://github.com/thenguyenit/blogs/wiki/Clean-Architecture)
 * [A week with golang](https://github.com/thenguyenit/blogs/wiki/A-week-with-golang)
 * [A first project with golang](https://github.com/thenguyenit/blogs/wiki/A-first-project-with-golang)
 * [A second project with golang (simple RESTful API)](https://github.com/thenguyenit/blogs/wiki/A-second-project-with-golang-(simple-RESTful-API))
+* [Machine Learning](https://github.com/thenguyenit/blogs/wiki/Machine-Learning)
 
 ## 2016 - 2017
 * [Git Process](https://github.com/thenguyenit/blogs/wiki/Git-Process)
