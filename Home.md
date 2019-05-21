@@ -10,7 +10,7 @@ My passion builds a lot of beautiful products, from idea to shipping the final. 
 > Tôi sẽ viết lại những thứ tôi cảm thấy mình mơ hồ hay lạc trôi trong những câu chuyện của mọi người, nó có thể là lý thuyết củ hành hay heroin, 😃 nhưng phần nhiều là kiến thức về kỹ thuật ngành.
 
 ## 2019
-* [Git Process is improved](https://github.com/thenguyenit/blogs/wiki/Git-Process)
+* [Git Process](https://github.com/thenguyenit/blogs/wiki/Git-Process)
 * [What is Agile?](https://github.com/thenguyenit/blogs/wiki/The-Agile)
 * [Dùng lý thuyết củ hành để tìm hiểu gRPC](https://github.com/thenguyenit/blogs/wiki/D%C3%B9ng-l%C3%BD-thuy%E1%BA%BFt-c%E1%BB%A7-h%C3%A0nh-%C4%91%E1%BB%83-t%C3%ACm-hi%E1%BB%83u-gRPC)
 * [MySQL-Replication](https://github.com/thenguyenit/blogs/wiki/MySQL-Replication)
