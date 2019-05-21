@@ -35,6 +35,4 @@ Otherwise, Backlog Grooming Meeting help the product backlog more clear, It help
 
 ## Kanban
 
-Kanban is focused on getting things done as fast as possible, giving teams the ability to react to change even faster than scrum and continuous releases.
-
-Kanban work in the To Do column.
+Kanban is focused on getting things done as fast as possible, giving teams the ability to react to change even faster than scrum and continuous releases. A rule to limit the amount of work tobe done based on the team's capacity.
