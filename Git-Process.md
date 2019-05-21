@@ -30,7 +30,7 @@ May branch checkout from: **master**
 
 Release branch can use for integration testing and user acceptance test. After finished testing must merge back to **master** via merge request
 
-#### Finishing release branch
+## Finishing release branch
 
 When the state of the release branch is ready to become a real release
 
@@ -44,9 +44,7 @@ Merge made by recursive.
 $ git tag -a 1.2
 ```
 
-<br>
-
-### Hotfix branch
+## Hotfix branch
 
 **Branch name convention:** hotfix/**
 
