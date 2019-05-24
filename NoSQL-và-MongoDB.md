@@ -90,8 +90,16 @@ Replication là cách mà chúng ta copy dữ liệu từ master ra thành nhi�
 # Sharding
 
 Sharding là phương pháp phân tán dữ liệu ra nhiều server
-Với 
-MongoDB hỗ trợ việc sharding theo horizontal scaling  
+
+Với những ứng dụng có một lượng data rất lớn việc lưu trữ ở một server sẽ khó khăn và tốn nhiều chi phí.
+
+Có 2 phương pháp để scale khi data phát triển là vertical scaling và horizontal scaling
+
+Vertical scaling là scale theo chiều dọc, nó có nghĩa là bạn sẽ thêm ổ cứng, thêm RAM, CPU.
+
+Horizontal scaling là scale theo chiều ngang, nó có nghĩa là bạn chỉ cần thêm server vào khi cần.
+
+MongoDB hỗ trợ việc sharding theo horizontal scaling, và việc này giúp ứng dụng scale dễ hơn, và nếu bạn có tiền nữa thì có thể sử dụng service Mongo Atlas, nó hỗ trợ rất tốt trong việc sharding cluster.
 
 **Reference**
 * [SQL to MongoDB Mapping](https://docs.mongodb.com/manual/reference/sql-comparison/)
