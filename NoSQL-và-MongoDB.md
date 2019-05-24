@@ -2,6 +2,21 @@ Việc chọn lựa database phù hợp cho một ứng dụng là rất quan tr
 
 NoSQL và SQL đều có những ưu nhược điểm riêng, vì thế việc chọn đúng database cho từng ứng dụng hay nhỏ hơn là cho từng service sẽ là bài toán cần cân nhắc khi bắt tay vào xây dựng một ứng dụng.
 
+# Vài điều cần xem xét khi chọn lựa database:
+
+1. Performance
+Nếu bạn xây dựng một ứng dụng cần xử lý và lưu trữ hàng ngàn rows per second thì RDBMS vẫn có thể cân được (chưa tính tới việc dùng bảng Enterprise) Nhưng NoSQL lại có thể cân với lượng request cả triệu writes per second. Và về cơ bản NoSQL sẽ scale tốt hơn với một chi phí thấp hơn.
+
+2. Dung lượng
+Vận tốc * Thời gian = Quãng đường / Dung lượng lưu trữ
+Hãy thử tính xem tốc độ tăng trưởng dữ liệu của bạn như thế nào. Nhưng lưu ý NoSQL được thiết kế theo hướng scale-out nên chi phí sẽ rẻ hơn RDBMS.
+
+3. Đa dạng dữ liệu
+Ứng dụng dữ liệu của bạn lưu trữ theo kiểu gì? Có tồn tại kiểu semi-unstructured hay unstructured không? Nếu có thì NoSQL là một lựa chọn tốt hơn.
+
+4. Latency 
+Là khoảng thời gian giữa việc ghi dữ liệu xuống database và thời gian đọc nó để make a decision. Nếu latency cho phép khoảng vài seconds thì in memory SQL và NoSQL có thể làm được.
+
 # What is NoSQL?
 
 NoSQL được phát triển dựa trên khó khăn mà nhiều ứng dụng ngày nay gặp phải, đó có thể là:
@@ -36,19 +51,48 @@ Relational Database bắt buộc Schema phải được định hình trước k
 
 # MongoDB
 
-# Relational Database and Non Relational Database
+Nếu ứng dụng hoặc service của bạn có data structure theo hướng document, có lượng request lớn (hàng triệu writes per second) và cần improve performance hay cần scale out trong tương lai với chi phí thấp thì NoSQL và MongoDB là một lựa chọn không tồi.
 
 # Transactions
 
-# Indexes
+MongoDB 3.2 đã hỗ trợ transaction trên 1 document và đến version 4.0 đã hỗ trợ transaction trên multi-document.
 
-# Streams
+```php
+// Start a session.
+session = db.getMongo().startSession( { readPreference: { mode: "primary" } } );
 
-# Storage Engine 
+employeesCollection = session.getDatabase("hr").employees;
+eventsCollection = session.getDatabase("reporting").events;
 
-# Data Modesl
+// Start a transaction
+session.startTransaction( { readConcern: { level: "snapshot" }, writeConcern: { w: "majority" } } );
+
+// Operations inside the transaction
+try {
+   employeesCollection.updateOne( { employee: 3 }, { $set: { status: "Inactive" } } );
+   eventsCollection.insertOne( { employee: 3, status: { new: "Inactive", old: "Active" } } );
+} catch (error) {
+   // Abort transaction on error
+   session.abortTransaction();
+   throw error;
+}
+
+// Commit the transaction using write concern set at transaction start
+session.commitTransaction();
+
+session.endSession();
+```
 
 # Replication 
 
+Replication là cách mà chúng ta copy dữ liệu từ master ra thành nhiều server khác, cách này thường dùng để backup ở nhiều location để phòng trường hợp thảm hoạ, hay đường dùng trong việc giảm tải việc đọc vào master server, và việc read hay reporting sẽ sử dụng slave server.
+
 # Sharding
+
+Sharding là phương pháp phân tán dữ liệu ra nhiều server
+Với 
+MongoDB hỗ trợ việc sharding theo horizontal scaling  
+
+**Reference**
+* [SQL to MongoDB Mapping](https://docs.mongodb.com/manual/reference/sql-comparison/)
 
