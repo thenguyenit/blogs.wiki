@@ -38,7 +38,7 @@ Một việc rất quan trọng sau khi quyết định chọn kiến trúc Micr
 * Những service có thể tự test độc lập với nhau được.
 * Một team có thể đảm nhiệm một hoặc nhiều service những team-size khoảng 1 tiểu đội (6-10 lính) là vừa.
 
-# Microservice Application pattern
+# Microservice Application Pattern
 
 * **The Database per Service:** mỗi service sẽ có một database của riêng mình để chắc chắn rằng việc kết nối giữa các service là nhỏ nhất. Nhưng một giải pháp cũng được sử dụng rất nhiều đó là shared database.
 
@@ -50,5 +50,3 @@ Một việc rất quan trọng sau khi quyết định chọn kiến trúc Micr
 
 * **Service deployment:** Việc deploy các service cũng rất đa dạng, có thể là single service per host hoặc multiple service per host hay service instance per container with Kubernetes hay Serverless.
 
-# Infrastructure 
-Service mesh 
