@@ -14,6 +14,11 @@ Sở dĩ có sự khác nhau như vậy là do đầu vào của những môi tr
 Go compiler chọn option thứ 3, biên dịch từ Golang sang machine code luôn, ngôn ngữ mà CPU có thể hiểu được, và điều này dẫn đến việc triển khai hay deployment sẽ trở nên đơn giản hơn, chỉ cần chọn build ở môi một trường tương ứng như Linux, Window(amd32, amd64), MacOS và dùng file build là có thể sử dụng được ngay luôn.
 (khác với PHP ngôn ngữ mình đang dùng là thuộc loại thông dịch nên phải cần cài đặt môi trường và số lượng file deploy rất lớn)
 
+#### Giảm số lượng lỗi về data type
+
+Compiled và static typing trong các ngôn ngữ lập trình sẽ giúp phát hiện những lỗi về data typing hay các lỗi ngớ ngẩn trước khi run-time. 
+Điều này không có ở những ngôn ngữ dạng thông dịch Interpreted như PHP hay Python, việc kiểm tra chỉ xảy ra lúc Run-Time.
+
 #### Golang không có những thuộc tính của một ngôn ngữ hướng đối tượng OOP
 
 Go không dùng Class, cũng không có tính kế thừa, theo mình thì ưu điểm của việc này là làm code dễ đọc và dễ hình dung hơn. Nhưng riêng mình thì không thích điều này lắm.
