@@ -45,7 +45,31 @@ Nhưng Go có thể định nghĩa public/private attributes và methods bằng 
 
 ## Abstraction
 
-Go chỉ có interface để thực hiện tính trừu tượng mà không có abstract và không thể hiện bằng cách implement một hoặc nhiều interface mà thể hiện dưới dạng Receiver có những function cùng tên, giống parameters, giống return
+Go chỉ có interface để thực hiện tính trừu tượng mà không có abstract và không thể hiện bằng cách implement một hoặc nhiều interface mà thể hiện dưới dạng Receiver có những function cùng tên, giống parameters, giống return.
+
+Ví dụ bên dưới thể hiện MyFakeClassA, MyFakeClassB  là một cách thể hiện của interface FakeClass
+
+```go
+type FakeClass interface {
+    funcName(param1 string, param2 int) (string, error)
+}
+
+type MyFakeClassA struct {
+    attr1 string
+}
+
+func (fc *MyFakeClassA) funcName(param1 string, param2 int) (string, error) {
+    //TODO
+}
+
+type MyFakeClassB struct {
+    attr1 string
+}
+
+func (fc *MyFakeClassB) funcName(param1 string, param2 int) (string, error) {
+    //TODO
+}
+```
 
 ## Inheritance 
 
