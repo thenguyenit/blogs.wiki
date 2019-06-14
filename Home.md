@@ -10,6 +10,7 @@ My passion builds a lot of beautiful products, from idea to shipping the final. 
 > Tôi sẽ viết lại những thứ tôi cảm thấy mình mơ hồ hay lạc trôi trong những câu chuyện của mọi người, nó có thể là lý thuyết củ hành hay heroin, 😃 nhưng phần nhiều là kiến thức về kỹ thuật ngành.
 
 ## 2019
+* [OOP in Go](https://github.com/thenguyenit/blogs/wiki/OOP-in-Go)
 * [Git Process](https://github.com/thenguyenit/blogs/wiki/Git-Process)
 * [Microservice](https://github.com/thenguyenit/blogs/wiki/Microservice)
 * [NoSQL và MongoDB](https://github.com/thenguyenit/blogs/wiki/NoSQL-v%C3%A0-MongoDB)
