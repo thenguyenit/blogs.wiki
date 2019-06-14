@@ -51,14 +51,14 @@ Ví dụ bên dưới thể hiện MyFakeClassA, MyFakeClassB  là một cách t
 
 ```go
 type FakeClass interface {
-    funcName(param1 string, param2 int) (string, error)
+    FuncName(param1 string, param2 int) (string, error)
 }
 
 type MyFakeClassA struct {
     attr1 string
 }
 
-func (fc *MyFakeClassA) funcName(param1 string, param2 int) (string, error) {
+func (fc *MyFakeClassA) FuncName(param1 string, param2 int) (string, error) {
     //TODO
 }
 
@@ -66,7 +66,7 @@ type MyFakeClassB struct {
     attr1 string
 }
 
-func (fc *MyFakeClassB) funcName(param1 string, param2 int) (string, error) {
+func (fc *MyFakeClassB) FuncName(param1 string, param2 int) (string, error) {
     //TODO
 }
 ```
