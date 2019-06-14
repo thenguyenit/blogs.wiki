@@ -49,7 +49,22 @@ Go chỉ có interface để thực hiện tính trừu tượng mà không có 
 
 ## Inheritance 
 
-Go không có kế thừa
+Go không có kế thừa cũng như không có keyword **extend**
+
+Nhưng Go có một cách khác để thể hiện việc kế thừa là embedded struct trong một struct
+
+Ví dụ:
+
+```go
+type MyFakeClassA struct {
+    attr1 string
+}
+
+type MyFakeClassB struct {
+    attr1 string
+    attr2 *MyFakeClassA
+}
+```
 
 ## Polymorphism 
 
