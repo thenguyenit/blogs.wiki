@@ -75,3 +75,8 @@ class WorkerPool {
 }
 ```
 
+## Front Controller 
+
+## Observer
+
+## MVC, HMVC 
