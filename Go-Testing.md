@@ -42,3 +42,24 @@ Mockery:
 ```
 mockery -I
 ```
+
+CURL Cheat sheet
+
+```bash
+# -u user:pass # --user: Authentication
+# -d data to POST
+# -X Request
+# -A <str>         # --user-agent
+# -b name=val      # --cookie
+# -b FILE          # --cookie
+# -H "X-Foo: y"    # --header
+
+curl -u foo:bar -d '{"value":"NTN"}' -H "Content-Type:application/json" -X POST http://localhost:8080/admin
+
+# multipart file upload
+curl -v -include --form key1=value1 --form upload=@localfilename URL
+
+curl -X POST http://localhost:8080/upload \
+  -F "file=@/Users/appleboy/test.zip" \
+  -H "Content-Type: multipart/form-data"
+```
