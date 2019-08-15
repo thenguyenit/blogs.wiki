@@ -5,16 +5,16 @@ My name is Nguyen (Johnny), I'm a software engineer mainly interested in web dev
 ### SKILLS
 
 - 7 years of experience in web development (LAMP stack).
-- 3 years of experience in lead team (2 members).
+- 3 years of experience in lead team (2 - 5 members).
 - 4 years work with Agile/Scrum development process.
 - Experience in performance and security for web.
 - Experience in scalable structure adaptable large request.
 - Experience in E-commerce and game portal with integration to the third party.
-- Experience basic in DevOps.
+- Experience basic in Dev-Ops.
 
 
 ### WORD EXPERIENCE
-#### Fossil Vietnam - _Senior developer/SubLead Web/E-commerce team_
+#### Fossil Vietnam - _Senior developer/Sub-Lead Web/E-commerce team_
 _August 2017 - present_
 
 Project: Skagen - E-commerce website
@@ -23,7 +23,7 @@ Role & Achievement:
 
 - Migrating the current website from WebSphere Commerce to Magento 2
 - Integration between Magento with SAP, the payment gateway, Power Review for rating service, Social Content service (Curalate), Salesforce Marketing Cloud,...
-- Working with DevOps team to create a Showroom environment that is support for functional testing. This environment will get continuous integration techniques for building an independent environment for every feature of every engineer. 
+- Working with Dev-Ops team to create a Showroom environment that is support for functional testing. This environment will get continuous integration techniques for building an independent environment for every feature of every engineer. 
 - Working with a Project Manager to analyze the requirement from the business team and design a technical specification document for developing.
 - Improving performance and security for the E-commerce site.
 - Unit testing and CI are the most important in the development cycle. They will increase the velocity of a Sprint.
@@ -38,7 +38,7 @@ Project: One-Lotto - Purchase lottery tickets online
 Role & Achievement:
 
 - Create blank source code with Laravel and choose technicals use on project.
-- Defined git workflow on bitbucket.
+- Defined git workflow on Bitbucket.
 - Build hedging and winning scan module.
 - Setting up continuous integration with Jenkin.
 - Understanding database versioning management process.
@@ -96,7 +96,7 @@ Specialization: Information technology
 
 **Back-end:** ​ LAMP, Laravel, Zend , ​ Magento, Restful, PHP-Unit
 
-**Front-end:** ​ AngularJS, VueJS, Jquery, Bootstrap css
+**Front-end:** ​ AngularJS, VueJS, Jquery, Bootstrap CSS
 
 **Server:** ​ Ubuntu, Nginx, AWS-EC2, AWS-S3, AWS-CDN
 
