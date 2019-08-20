@@ -158,3 +158,8 @@ References:
 * nikto
 * kali linux
 * ssllabs
+
+## Quiz
+* https://www.owasp.org/index.php/OWASP_Top_10_Threats_and_Mitigations_Exam_-_Single_Select
+* https://www.owasp.org/index.php/OWASP_Top_10_Threats_and_Mitigations_Exam_-_Multiple_Select
+
