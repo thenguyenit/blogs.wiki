@@ -147,6 +147,8 @@ Việc thiếu log hay monitoring không đầy đủ sẽ cho phép Attacker "�
 
 References:
 * [OWASP Top 10](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf)
+* [Secure Coding Practices Checklist](https://www.owasp.org/index.php/OWASP_Secure_Coding_Practices_Checklist)
+* [Video Tranining](https://www.cybrary.it/course/secure-coding/)
 * [Application Security Verification](https://www.owasp.org/index.php/Category:OWASP_Application_Security_Verification_Standard_Project)
 * [Cheatsheets](https://github.com/OWASP/CheatSheetSeries/tree/master/cheatsheets)
 
