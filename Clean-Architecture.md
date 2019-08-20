@@ -42,3 +42,5 @@ Layer ngoài cùng là các thư viện của Framework và libraries.
 ### Tóm lại 
 
 Việc phân tách phần mềm ra thành các lớp với những dependency rules sẽ rất hữu ích khi bất kỳ bộ phận bên ngoài của hệ thống trở nên lỗi thời, chẳng hạn như cơ sở dữ liệu, hoặc web framework, bạn hoàn toàn có thể thay thế chúng với một effort tối thiểu.
+
+Repo to practice: https://github.com/thenguyenit/go-clean-architecture
