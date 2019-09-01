@@ -1,4 +1,4 @@
-Không phải ứng dụng nào sử dụng thiết kế microservice cũng thành công, mình thấy sự trầy trật và khó khăn rất nhiều, nếu bạn thích một kiến trúc mà có thể giúp việc phát triển phần mềm nhanh chóng, Micro-Service là một lựa chọn đúng, nhưng với bất cứ sự chọn lựa nào, chúng ta cũng phải cân đo đong đếm giữa lợi ích và rủi ro so để đi đến mục đích mà bạn muốn đạt được.
+Không phải ứng dụng nào sử dụng thiết kế Microservice cũng thành công, mình thấy sự trầy trật và khó khăn rất nhiều, nếu bạn thích một kiến trúc mà có thể giúp việc phát triển phần mềm nhanh chóng, Micro-Service là một lựa chọn đúng, nhưng với bất cứ sự chọn lựa nào, chúng ta cũng phải cân đo đong đếm giữa lợi ích và rủi ro so để đi đến mục đích mà bạn muốn đạt được.
 
 ## Microservice 
 
