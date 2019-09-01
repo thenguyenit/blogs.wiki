@@ -38,7 +38,10 @@ Một việc rất quan trọng sau khi quyết định chọn kiến trúc Micr
 
 #### 4 bước để bắt tay vào thiết kế một ứng dụng microservice thành công được Gartner tổng quan lại:
 
-1. 
+1. Xác định chiến lược để quản lý những thành phần phụ thuộc trong hệ thống
+2. Liên tục xác định và tách nhỏ service.
+3. Thiết kế những service với những sợi dây kết nối lỏng lẻo.
+4. Quản lý life-cycle của những service.
 
 #### Tách ứng dụng thành những service như thế nào?
 
