@@ -1,11 +1,15 @@
-Bạn tưởng tượng bạn đang làm việc với một ứng dụng mà số lượng các module, library và code base là khổng lồ, team members lên đến một trung đội (20-40 lính) tất cả chúng kết nối một cách chặt chẽ ở kiến trúc Monolithic. Và đây là những điều mà ai cũng có thể đoán được bạn sẽ gặp:
-* Khi mà lượng code base và số tính năng quá lớn sẽ dẫn đến việc phát triển thêm tính năng sẽ rất chậm chạp.
-* Người cũ ra đi, người mới đến, điều này diễn ra một thời gian dài sẽ để lại cho ứng dụng rất nhiều kết nối vô hình hơn.
-* Thời gian deployment hay downtime sẽ cao hơn 
-* Khi công nghệ đang sử dụng có phần ì ạch và cần thay máu
-* Rất khó khăn trong việc scale 
+Không phải ứng dụng nào sử dụng thiết kế microservice cũng thành công, mình thấy sự trầy trật và sai căn bản rất nhiều, nếu bạn thích một kiến trúc mà có thể giúp việc phát triển phần mềm nhanh chóng, nhưng với bất cứ sự chọn lựa nào, chúng ta cũng phải cân chỉnh giữa lợi ích và rủi ro với mục đích tiến tới.
 
-Microservice ra đời dựa trên ý tưởng giải quyết những vấn đề gặp phải của một ứng dụng lớn, phức tạp và cần scale tốt.
+## Microservice 
+
+Bạn tưởng tượng bạn đang làm việc với một ứng dụng mà số lượng các module, library và code base là khổng lồ, team members lên đến một trung đội (20-40 lính) tất cả chúng kết nối một cách chặt chẽ ở kiến trúc Monolithic. Và đây là những điều mà ai cũng có thể đoán được bạn sẽ gặp:
+* Khi mà lượng code base và số tính năng quá lớn sẽ dẫn đến việc phát triển thêm tính năng sẽ rất chậm chạp, bạn không thể tách ra nhiều team và mỗi team phát triển và vận hành những feature khác nhau.
+* Người cũ ra đi, người mới đến, điều này diễn ra một thời gian dài sẽ để lại cho ứng dụng rất nhiều kết nối vô hình hơn.
+* Thời gian deployment hay downtime sẽ cao hơn. Nếu là một ứng dụng đòi hỏi zero downtime như e-commerce, tốc độ phát triển nhanh, việc deploy cho từng feature mới và đảm bảo những version cũ vẫn hoạt động, nó là một bài toán khó cho monolith.
+* Khi công nghệ đang sử dụng có phần ì ạch và cần thay máu.
+* Rất khó khăn trong việc scale vì việc scale giống như là clone application ra thành nhiều instances.
+
+Microservice ra đời dựa trên ý tưởng giải quyết những vấn đề gặp phải của một ứng dụng lớn, phức tạp và cần scale tốt. Biết ưu điểm là nhiều vậy nhưng nhược điểm của kiến trúc này cũng nhiều không kém, để bắt tay vào thiết kế một kiến trúc microservice cần tham khảo qua những người dẫn đường như [Gartner](https://www.gartner.com/smarterwithgartner/4-steps-to-design-microservices-for-agile-architecture/) chẳng hạn nhé!.
 
 # Application architecture
 
@@ -20,6 +24,7 @@ Kiến trúc mà một ứng dụng đóng gói thành 1 sau đó kết hợp v�
 ![](https://github.com/thenguyenit/blogs/raw/master/images/Microservice-infrastructure.png)
 
 Kiến trúc mà một ứng dụng được tách ra thành nhiều service nhỏ phục vụ cho những mục đích business khác nhau.
+Một kiến trúc microservice thành công nên được deploy và scale một cách độc lập.
 
 **Ưu điểm:**
 * Nếu xem mỗi service là một product nhỏ thì điều này sẽ dễ dàng tìm hiểu ứng dụng cho người mới hơn
@@ -31,6 +36,10 @@ Kiến trúc mà một ứng dụng được tách ra thành nhiều service nh�
 
 Một việc rất quan trọng sau khi quyết định chọn kiến trúc Microservice là tách service, việc tách service rất dễ sai một li đi một xị bởi những vấn đề liên quan gặp phải sau này.
 
+#### 4 bước để bắt tay vào thiết kế một ứng dụng microservice thành công được Gartner tổng quan lại:
+
+1. 
+
 #### Tách ứng dụng thành những service như thế nào?
 
 * Tạo ra những kết nối lỏng lẻo giữa những service với nhau. 
@@ -40,7 +49,7 @@ Một việc rất quan trọng sau khi quyết định chọn kiến trúc Micr
 
 # Microservice Application Pattern
 
-* **The Database per Service:** mỗi service sẽ có một database của riêng mình để chắc chắn rằng việc kết nối giữa các service là nhỏ nhất. Nhưng một giải pháp cũng được sử dụng rất nhiều đó là shared database.
+* **The Database per Service:** mỗi service sẽ có một database của riêng mình để chắc chắn rằng việc kết nối giữa các service là nhỏ nhất. Tránh tối thiểu việc dùng chung shared database, mỗi database phải có service owner, nếu một collection hay một table được owner bởi nhiều service thì nên xem những thuộc tính nào thuộc quyền quản lý của service nào.
 
 * **API Gateway pattern:** là nơi trung chuyển tất cả các request từ client đến những service tương ứng.
 
