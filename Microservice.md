@@ -1,15 +1,23 @@
-Không phải ứng dụng nào sử dụng thiết kế Microservice cũng thành công, mình thấy sự trầy trật và khó khăn rất nhiều, nếu bạn thích một kiến trúc mà có thể giúp việc phát triển phần mềm nhanh chóng, Micro-Service là một lựa chọn đúng, nhưng với bất cứ sự chọn lựa nào, chúng ta cũng phải cân đo đong đếm giữa lợi ích và rủi ro so để đi đến mục đích mà bạn muốn đạt được.
+Nếu bạn thích một kiến trúc mà có thể giúp đẩy nhanh tốc độ phát triển phần mềm, Micro-Service là một lựa chọn đúng, nhưng bạn biết với bất cứ sự chọn lựa nào, chúng ta cũng phải cân đo đong đếm giữa lợi ích và rủi ro để đi đến mục đích mà bạn muốn đạt được. Và lưu ý không phải ứng dụng nào sử dụng kiến trúc Microservice cũng thành công, và có được một kiến trúc Microservice thành công cũng không phải dễ, nó phức tạp hơn kiến trúc truyền thống vì thế đòi hỏi nhiều mồ hôi và kỷ luật hơn để thiết kế, xây dựng và vận hành.
+
+Nhưng có được một kiến trúc Microservice tốt, chắc chắn sẽ giúp tăng tốc được tốc độ phát triển sản phần mềm và hỗ trợ việc scaling tốt hơn.
 
 ## Microservice 
 
 Bạn tưởng tượng bạn đang làm việc với một ứng dụng mà số lượng các module, library và code base là khổng lồ, team members lên đến một trung đội (20-40 lính) tất cả chúng kết nối một cách chặt chẽ ở kiến trúc Monolithic. Và đây là những điều mà ai cũng có thể đoán được bạn sẽ gặp:
-* Khi mà lượng code base và số tính năng quá lớn sẽ dẫn đến việc phát triển thêm tính năng sẽ rất chậm chạp, bạn không thể tách ra nhiều team và mỗi team phát triển và vận hành những feature khác nhau.
+* Khi mà lượng code base và số tính năng quá lớn sẽ dẫn đến việc phát triển thêm tính năng sẽ chậm hơn.
 * Người cũ ra đi, người mới đến, điều này diễn ra một thời gian dài sẽ để lại cho ứng dụng rất nhiều kết nối vô hình hơn.
 * Thời gian deployment hay downtime sẽ cao hơn. Nếu là một ứng dụng đòi hỏi zero downtime như e-commerce, tốc độ phát triển nhanh, việc deploy cho từng feature mới và đảm bảo những version cũ vẫn hoạt động, nó là một bài toán khó cho monolith.
 * Khi công nghệ đang sử dụng có phần ì ạch và cần thay máu.
 * Rất khó khăn trong việc scale vì việc scale giống như là clone application ra thành nhiều instances.
 
-Microservice ra đời dựa trên ý tưởng giải quyết những vấn đề gặp phải của một ứng dụng lớn, phức tạp và cần scale tốt. Biết ưu điểm là nhiều vậy nhưng nhược điểm của kiến trúc này cũng nhiều không kém, để bắt tay vào thiết kế một kiến trúc microservice cần tham khảo qua những người dẫn đường như [Gartner](https://www.gartner.com/smarterwithgartner/4-steps-to-design-microservices-for-agile-architecture/) chẳng hạn nhé!.
+Và đôi khi điều chúng ta cần là:
+* Tăng tốc độ phát triển sản phẩm lên.
+* Tách ra nhiều team và mỗi team phát triển và vận hành những feature là độc lập hay ít phụ thuộc.
+* Scaling theo từng service.
+* Cần sử dụng những công nghệ mới.
+
+Microservice ra đời dựa trên ý tưởng giải quyết những vấn đề gặp phải của một ứng dụng lớn, phức tạp và cần scale tốt. Biết ưu điểm là nhiều vậy nhưng nhược điểm của kiến trúc này cũng nhiều không kém, để bắt tay vào thiết kế một kiến trúc microservice nên nhớ cần tham khảo qua những người dẫn đường như [Gartner](https://www.gartner.com/smarterwithgartner/4-steps-to-design-microservices-for-agile-architecture/) chẳng hạn nhé!.
 
 # Application architecture
 
@@ -23,8 +31,7 @@ Kiến trúc mà một ứng dụng đóng gói thành 1 sau đó kết hợp v�
 
 ![](https://github.com/thenguyenit/blogs/raw/master/images/Microservice-infrastructure.png)
 
-Kiến trúc mà một ứng dụng được tách ra thành nhiều service nhỏ phục vụ cho những mục đích business khác nhau.
-Một kiến trúc microservice thành công nên được deploy và scale một cách độc lập.
+Là kiến trúc mà một ứng dụng được tách ra thành nhiều service sao cho những service này được deploy và scale một cách độc lập.
 
 **Ưu điểm:**
 * Nếu xem mỗi service là một product nhỏ thì điều này sẽ dễ dàng tìm hiểu ứng dụng cho người mới hơn
