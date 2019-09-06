@@ -2,22 +2,11 @@ Nếu bạn thích một kiến trúc mà có thể giúp đẩy nhanh tốc đ�
 
 Nhưng có được một kiến trúc Microservice tốt, chắc chắn sẽ giúp tăng tốc được tốc độ phát triển sản phần mềm và hỗ trợ việc scaling tốt hơn.
 
-## Microservice 
+>  “The superpowers of MSA can, in large part, be attributed to the benefits of loose coupling and decomposing systems into component services that can be developed, deployed and operated independently of each other,” says Gary Olliffe,
 
-Bạn tưởng tượng bạn đang làm việc với một ứng dụng mà số lượng các module, library và code base là khổng lồ, team members lên đến một trung đội (20-40 lính) tất cả chúng kết nối một cách chặt chẽ ở kiến trúc Monolithic. Và đây là những điều mà ai cũng có thể đoán được bạn sẽ gặp:
-* Khi mà lượng code base và số tính năng quá lớn sẽ dẫn đến việc phát triển thêm tính năng sẽ chậm hơn.
-* Người cũ ra đi, người mới đến, điều này diễn ra một thời gian dài sẽ để lại cho ứng dụng rất nhiều kết nối vô hình hơn.
-* Thời gian deployment hay downtime sẽ cao hơn. Nếu là một ứng dụng đòi hỏi zero downtime như e-commerce, tốc độ phát triển nhanh, việc deploy cho từng feature mới và đảm bảo những version cũ vẫn hoạt động, nó là một bài toán khó cho monolith.
-* Khi công nghệ đang sử dụng có phần ì ạch và cần thay máu.
-* Rất khó khăn trong việc scale vì việc scale giống như là clone application ra thành nhiều instances.
+> Lợi ích của việc phân tách hệ thống và tạo ra những kết nỗi lỏng lẽo giữa cách services là có thể được deploy, develop và vận hành một cách độc lập lẫn nhau.
 
-Và đôi khi điều chúng ta cần là:
-* Tăng tốc độ phát triển sản phẩm lên.
-* Tách ra nhiều team và mỗi team phát triển và vận hành những feature là độc lập hay ít phụ thuộc.
-* Scaling theo từng service.
-* Cần sử dụng những công nghệ mới.
-
-Microservice ra đời dựa trên ý tưởng giải quyết những vấn đề gặp phải của một ứng dụng lớn, phức tạp và cần scale tốt. Biết ưu điểm là nhiều vậy nhưng nhược điểm của kiến trúc này cũng nhiều không kém, để bắt tay vào thiết kế một kiến trúc microservice nên nhớ cần tham khảo qua những người dẫn đường như [Gartner](https://www.gartner.com/smarterwithgartner/4-steps-to-design-microservices-for-agile-architecture/) chẳng hạn nhé!.
+## 
 
 # Application architecture
 
