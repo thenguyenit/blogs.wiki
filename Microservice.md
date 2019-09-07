@@ -2,11 +2,10 @@ Nếu bạn thích một kiến trúc mà có thể giúp đẩy nhanh tốc đ�
 
 Nhưng có được một kiến trúc Microservice tốt, chắc chắn sẽ giúp tăng tốc được tốc độ phát triển sản phần mềm và hỗ trợ việc scaling tốt hơn.
 
->  “The superpowers of MSA can, in large part, be attributed to the benefits of loose coupling and decomposing systems into component services that can be developed, deployed and operated independently of each other,” says Gary Olliffe,
+Theo Gary Olliffe, chuyên gia nguyên cứu của Gartner:
+>  “The superpowers of MSA can, in large part, be attributed to the benefits of loose coupling and decomposing systems into component services that can be developed, deployed and operated independently of each other,”
 
 > Lợi ích của việc phân tách hệ thống và tạo ra những kết nỗi lỏng lẽo giữa cách services là có thể được deploy, develop và vận hành một cách độc lập lẫn nhau.
-
-## 
 
 # Application architecture
 
@@ -22,24 +21,31 @@ Kiến trúc mà một ứng dụng đóng gói thành 1 sau đó kết hợp v�
 
 Là kiến trúc mà một ứng dụng được tách ra thành nhiều service sao cho những service này được deploy và scale một cách độc lập.
 
-**Ưu điểm:**
-* Nếu xem mỗi service là một product nhỏ thì điều này sẽ dễ dàng tìm hiểu ứng dụng cho người mới hơn
-* Service đơn giản điều này sẽ giúp phát triển thêm tính năng một cách nhanh chóng hơn
-* Chia ra nhiều nhóm nhỏ để tập trung làm việc với từng nhóm service, điều này sẽ giúp việc quản lý tốt hơn
-* Tận dụng những điểm mạnh của những công nghệ mới để nâng cấp hoặc có thể thay máu hoàn toàn.
-* Việc testing trên những service nhỏ sẽ tiết kiệm hơn so với việc testing trên một ứng dụng lớn và phức tạp 
-* Dễ tích hợp CI/CD và containerization trong việc deployment
-
 Một việc rất quan trọng sau khi quyết định chọn kiến trúc Microservice là tách service, việc tách service rất dễ sai một li đi một xị bởi những vấn đề liên quan gặp phải sau này.
 
+Đồng thời, việc Microservice hỗ trợ và quản trị sự thay đổi một cách nhanh chóng của ứng dụng, vì thế cần phải có một chiến lược để quản lý versioning ngay từ ban đầu
 #### 4 bước để bắt tay vào thiết kế một ứng dụng microservice thành công được Gartner tổng quan lại:
 
-1. Xác định chiến lược để quản lý những thành phần phụ thuộc trong hệ thống
-2. Liên tục xác định và tách nhỏ service.
+1. Xác định chiến lược để quản lý những thành phần phụ thuộc trong hệ thống.
+2. Liên tục xem xét và thực hiện tách service.
 3. Thiết kế những service với những sợi dây kết nối lỏng lẻo.
 4. Quản lý life-cycle của những service.
 
-#### Tách ứng dụng thành những service như thế nào?
+### 1. Xác định chiến lược để quản lý những thành phần phụ thuộc trong hệ thống.
+
+Sử dụng Distributed configuration management: 
+Thông tin cấu hình bao gồm topic names, queue names, database configuration, và rất nhiều biến môi trường khác nên được quản lý thay vì được câú hình trong .env file.
+
+Sử dụng Service Discovery:
+Các service sẽ liên lạc với nhau qua service name như Consul đang dùng, và Service Registry sẽ đãm nhiệm vai trò cho những service khác đăng ký sự tồn tại và sẵn sàng của mình, Registry cũng có thể là nơi chỉ điểm endpoint cho consumer.
+
+### 2. Liên tục xem xét và thực hiện tách service.
+
+### 3. Thiết kế những service với những sợi dây kết nối lỏng lẻo.
+
+### 4. Quản lý life-cycle của những service.
+
+## Tách ứng dụng thành những service như thế nào?
 
 * Tạo ra những kết nối lỏng lẻo giữa những service với nhau. 
 * Mỗi service sẽ mang tính đóng gói, kết nối chặt chẽ và là một tập những tính năng liên quan với nhau.
@@ -57,4 +63,14 @@ Một việc rất quan trọng sau khi quyết định chọn kiến trúc Micr
 * **Testing:** bao gồm Service Component Test và Service Integration Test 
 
 * **Service deployment:** Việc deploy các service cũng rất đa dạng, có thể là single service per host hoặc multiple service per host hay service instance per container with Kubernetes hay Serverless.
+
+
+
+**Ưu điểm:**
+* Service đơn giản, nhỏ điều này sẽ giúp việc phát triển thêm tính năng, testing nhanh chóng hơn.
+* Nếu xem mỗi service là một product nhỏ thì điều này sẽ dễ dàng tìm hiểu hơn.
+* Chia ra nhiều nhóm nhỏ để tập trung làm việc với từng nhóm service, điều này sẽ giúp việc quản lý tốt hơn.
+* Tận dụng những điểm mạnh của những công nghệ mới để nâng cấp hoặc có thể thay máu hoàn toàn.
+* Việc testing trên những service nhỏ sẽ tiết kiệm hơn so với việc testing trên một ứng dụng lớn và phức tạp 
+* Dễ tích hợp CI/CD và containerization trong việc development và deployment.
 
