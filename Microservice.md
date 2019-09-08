@@ -23,7 +23,8 @@ Là kiến trúc mà một ứng dụng được tách ra thành nhiều service
 
 Một việc rất quan trọng sau khi quyết định chọn kiến trúc Microservice là tách service, việc tách service rất dễ sai một li đi một xị bởi những vấn đề liên quan gặp phải sau này.
 
-Đồng thời, việc Microservice hỗ trợ và quản trị sự thay đổi một cách nhanh chóng của ứng dụng, vì thế cần phải có một chiến lược để quản lý versioning ngay từ ban đầu
+Đồng thời, việc Microservice hỗ trợ và quản trị sự thay đổi một cách nhanh chóng của ứng dụng, vì thế cần phải có một chiến lược để quản lý versioning ngay từ ban đầu.
+
 #### 4 bước để bắt tay vào thiết kế một ứng dụng microservice thành công được Gartner tổng quan lại:
 
 1. Xác định chiến lược để quản lý những thành phần phụ thuộc trong hệ thống.
@@ -31,21 +32,29 @@ Một việc rất quan trọng sau khi quyết định chọn kiến trúc Micr
 3. Thiết kế những service với những sợi dây kết nối lỏng lẻo.
 4. Quản lý life-cycle của những service.
 
-### 1. Xác định chiến lược để quản lý những thành phần phụ thuộc trong hệ thống.
+### 1. Các kỹ thuật để quản lý những thành phần phụ thuộc trong hệ thống.
 
-Sử dụng Distributed configuration management: 
+Sử dụng Distributed Configuration Management:
 Thông tin cấu hình bao gồm topic names, queue names, database configuration, và rất nhiều biến môi trường khác nên được quản lý thay vì được câú hình trong .env file.
 
 Sử dụng Service Discovery:
-Các service sẽ liên lạc với nhau qua service name như Consul đang dùng, và Service Registry sẽ đãm nhiệm vai trò cho những service khác đăng ký sự tồn tại và sẵn sàng của mình, Registry cũng có thể là nơi chỉ điểm endpoint cho consumer.
+Các service sẽ liên lạc với nhau qua service name, và Service Registry sẽ đảm nhiệm vai trò cho những service khác đăng ký sự tồn tại và sẵn sàng của mình, Registry cũng có thể là nơi chỉ điểm endpoint cho consumer.
 
 ### 2. Liên tục xem xét và thực hiện tách service.
 
+Việc phân tách services ở những hệ thống đã tồn tại dễ bị một trường hợp là nhiều service phụ thuộc vào data dùng chung.
+
 ### 3. Thiết kế những service với những sợi dây kết nối lỏng lẻo.
+
+Thiết kế những service sao cho những kết nối giữa những service là lỏng lẻo trong việc gọi lẫn nhau - Sự độc lập trong việc deployment.
+
+Phân tách data và xác định rõ owner data của từng service.
 
 ### 4. Quản lý life-cycle của những service.
 
-## Tách ứng dụng thành những service như thế nào?
+Microservice hỗ trợ việc thay đổi một cách nhanh chóng, vì thế cần có cách để quản lý versoning tốt nhất. Một hình ảnh mô tả sự phụ thuộc của các service với nhau và capacity của từng service là một lựa chọn . 
+
+## Tóm lại: viêc tách ứng dụng thành những service nên có những tiêu chí:
 
 * Tạo ra những kết nối lỏng lẻo giữa những service với nhau. 
 * Mỗi service sẽ mang tính đóng gói, kết nối chặt chẽ và là một tập những tính năng liên quan với nhau.
@@ -64,13 +73,10 @@ Các service sẽ liên lạc với nhau qua service name như Consul đang dùn
 
 * **Service deployment:** Việc deploy các service cũng rất đa dạng, có thể là single service per host hoặc multiple service per host hay service instance per container with Kubernetes hay Serverless.
 
-
-
-**Ưu điểm:**
-* Service đơn giản, nhỏ điều này sẽ giúp việc phát triển thêm tính năng, testing nhanh chóng hơn.
+**Ưu điểm của Microservice:**
+* Service đơn giản, nhỏ điều này sẽ giúp việc phát triển thêm tính năng nhanh hơn.
 * Nếu xem mỗi service là một product nhỏ thì điều này sẽ dễ dàng tìm hiểu hơn.
 * Chia ra nhiều nhóm nhỏ để tập trung làm việc với từng nhóm service, điều này sẽ giúp việc quản lý tốt hơn.
 * Tận dụng những điểm mạnh của những công nghệ mới để nâng cấp hoặc có thể thay máu hoàn toàn.
-* Việc testing trên những service nhỏ sẽ tiết kiệm hơn so với việc testing trên một ứng dụng lớn và phức tạp 
 * Dễ tích hợp CI/CD và containerization trong việc development và deployment.
 
