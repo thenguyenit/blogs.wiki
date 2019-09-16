@@ -32,7 +32,7 @@ Go Test:
 ```bash
 go test ./..
 
-go test ./... -cover -coverprofille=c.out
+go test ./... -cover -coverprofile=c.out
 
 #Open cover tool
 go tool cover -html=c.out  
