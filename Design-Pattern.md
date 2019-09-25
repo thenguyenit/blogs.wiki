@@ -75,6 +75,19 @@ class WorkerPool {
 }
 ```
 
+## Saga
+
+Saga pattern thường được sử dụng trong ngữ cảnh mà ứng dụng có những giao dịch liên quan đến nhiều service, và cần có một cơ chế để đảm bảo tính toàn vẹn dữ liệu trên các service.
+
+Nếu ứng dụng được thiết kế kiểu microservice và mỗi service tương ứng với một database tương ứng, thì việc thực hiện một giao dịch mang tính toàn vẹn không thể dựa vào tính ACID của database được.
+Ví dụ: bạn xây một ứng dụng e-commerce với nhiều service khác nhau trong đó có Order service và Customer's credit service. Ứng dụng phải đảm bảo rằng khi một đơn hàng mới được đặt sẽ không vượt quá số tiền còn lại trong ví. Vì Order và Customer sử dụng 2 database khác nhau nên không thể sử dụng được tính ACID của một database được.
+
+Giải pháp:
+
+Một Saga được xem như là một chuỗi các giao dịch. Mỗi giao dịch ở mỗi service sẽ thực hiện và cập nhật đến database sau đó sẽ publishes một message hoặc trigger một event đến những giao dịch tiếp theo, nếu giao dịch bị lỗi vì sai business rule thì nó sẽ publishes một message hoặc trigger một event để việc undo hoặc cancel giao dịch được thực hiện ở step phía trước nó.
+
+![Saga pattern](https://github.com/thenguyenit/blogs/blob/master/images/saga.png?raw=true)
+
 ## Front Controller 
 
 ## Observer
