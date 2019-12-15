@@ -31,4 +31,4 @@ Từ 1kg heroin có thể chế thành 25.000 tép heroin.
 
 ## Nguồn:
 * [Luật sư](https://lsx.vn/mot-banh-heroin-nang-bao-nhieu)
-* [Wiki](https://vi.wikipedia.org/wiki/Anh_t%C3%BAc)
+* [Wikipedia](https://vi.wikipedia.org/wiki/Anh_t%C3%BAc)
