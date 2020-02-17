@@ -4,14 +4,16 @@ My name is Nguyen (Johnny), I'm a software engineer mainly interested in web dev
   
 ### SKILLS
 
-- 7 years of experience in web development (LAMP stack).
-- 3 years of experience in lead team (2 - 5 members).
-- 4 years work with Agile/Scrum development process.
-- Experience in performance and security for web.
-- Experience in scalable structure adaptable large request.
-- Experience in E-commerce and game portal with integration to the third party.
-- Experience basic in Dev-Ops.
-
+- Optimistic and hardworking 
+- More than 8 years of experience in web development (LAMP stack) and Golang.
+- Languages, frameworks: Golang, PHP Laravel, PHP Magento 2 and basic in ReactJS.
+- Databases: MySQL, MongoDB, Elasticsearch.
+- 3 years of experience in a sub-lead with 4 members.
+- Enjoy working with Agile/Scrum development process and get an Agile certificate of Agile Vietnam. 
+- Experience to profile and improve performance and security for web application.
+- Experience in scalable architecture, CI/CD and testing in development cycle.
+- Experience in eCommerce  and game portal with integration to the third parties.
+- Basic in RESTful, MicroService, Docker and Cloud Services. 
 
 ### WORD EXPERIENCE
 #### Fossil Vietnam - _Senior developer/Sub-Lead Web/E-commerce team_
@@ -22,7 +24,7 @@ Project: Skagen - E-commerce website
 Role & Achievement:
 
 - Migrating the current website from WebSphere Commerce to Magento 2
-- Integration between Magento with SAP, the payment gateway, Power Review for rating service, Social Content service (Curalate), Salesforce Marketing Cloud,...
+- Integration the website with SAP, the payment gateway, Power Review for rating service, Social Content service (Curalate), Salesforce Marketing Cloud,...
 - Working with Dev-Ops team to create a Showroom environment that is support for functional testing. This environment will get continuous integration techniques for building an independent environment for every feature of every engineer. 
 - Working with a Project Manager to analyze the requirement from the business team and design a technical specification document for developing.
 - Improving performance and security for the E-commerce site.
